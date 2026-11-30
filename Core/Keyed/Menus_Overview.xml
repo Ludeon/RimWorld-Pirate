@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- UNUSED -->
+  <WorkTab>Work</WorkTab>
+  <StatisticsTab>Statistics</StatisticsTab>
+  <HistoryTab>History</HistoryTab>
+  <WorldTab>World</WorldTab>
+  <CurrentGoodwill>Current goodwill with this faction.</CurrentGoodwill>
+  <ColonyWealthTotal>Colony wealth</ColonyWealthTotal>
+  <ColonyWealthItems>Colony wealth (items)</ColonyWealthItems>
+  <ColonyWealthBuildings>Colony wealth (buildings)</ColonyWealthBuildings>
+  <DamageTaken>Damage taken</DamageTaken>
+  
+</LanguageData>

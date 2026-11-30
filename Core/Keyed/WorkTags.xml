@@ -1,0 +1,50 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+  <!-- EN: none -->
+  <WorkTagNone>None</WorkTagNone>
+  <!-- EN: intellectual -->
+  <WorkTagIntellectual>Intellectual</WorkTagIntellectual>
+  <!-- EN: dumb labor -->
+  <WorkTagManualDumb>Dumb labor</WorkTagManualDumb>
+  <!-- EN: skilled labor -->
+  <WorkTagManualSkilled>Skilled labor</WorkTagManualSkilled>
+  <!-- EN: violent -->
+  <WorkTagViolent>Violent</WorkTagViolent>
+  <!-- EN: shooting -->
+  <WorkTagShooting>TODO</WorkTagShooting>
+  <!-- EN: caring -->
+  <WorkTagCaring>Caring</WorkTagCaring>
+  <!-- EN: social -->
+  <WorkTagSocial>Social</WorkTagSocial>
+  <!-- EN: animals -->
+  <WorkTagAnimals>TODO</WorkTagAnimals>
+  <!-- EN: artistic -->
+  <WorkTagArtistic>Artistic</WorkTagArtistic>
+  <!-- EN: crafting -->
+  <WorkTagCrafting>Crafting</WorkTagCrafting>
+  <!-- EN: cooking -->
+  <WorkTagCooking>Cooking</WorkTagCooking>
+  <!-- EN: firefighting -->
+  <WorkTagFirefighting>Firefighting</WorkTagFirefighting>
+  <!-- EN: cleaning -->
+  <WorkTagCleaning>Cleaning</WorkTagCleaning>
+  <!-- EN: hauling -->
+  <WorkTagHauling>Hauling</WorkTagHauling>
+  <!-- EN: plant work -->
+  <WorkTagPlantWork>Plant work</WorkTagPlantWork>
+  <!-- EN: mining -->
+  <WorkTagMining>Mining</WorkTagMining>
+  <!-- EN: hunting -->
+  <WorkTagHunting>TODO</WorkTagHunting>
+  <!-- EN: constructing -->
+  <WorkTagConstructing>TODO</WorkTagConstructing>
+  <!-- EN: commoner work -->
+  <WorkTagCommoner>TODO</WorkTagCommoner>
+  <!-- EN: all work -->
+  <WorkTagAllWork>TODO</WorkTagAllWork>
+
+  <!-- UNUSED -->
+  <WorkTagScary>Scary</WorkTagScary>
+
+</LanguageData>
